@@ -1,0 +1,42 @@
+{
+  "advertencia_general": "Guías técnicas de referencia para apoyo en obra. Toda decisión estructural, carga, formaleta o diseño debe validarse con el ingeniero responsable y la normativa vigente.",
+  "guias": [
+    {
+      "id": "SEG-EPP",
+      "tema": "Equipos de Protección Personal (EPP) básicos en obra",
+      "recomendaciones": [
+        "Casco de seguridad con barbuquejo en zonas de trabajo o con riesgo de caída de objetos.",
+        "Botas de seguridad con puntera de protección y suela antideslizante.",
+        "Gafas de seguridad o careta facial al cortar, picar, esmerilar o manipular cemento/agregados.",
+        "Guantes apropiados según la tarea (vaqueta o nitrilo/recubiertos para manipulación de materiales y mezclas).",
+        "Protección auditiva en trabajos con cortadora, pulidora, vibrador o maquinaria ruidosa, y mascarilla/respirador en ambientes con polvo."
+      ]
+    },
+    {
+      "id": "CON-CURADO",
+      "tema": "Curado e hidratación del concreto y morteros",
+      "recomendaciones": [
+        "Mantener la superficie húmeda de forma constante durante los primeros 7 días (o según especificación del concreto y clima) para evitar fisuración por retracción plástica y alcanzar la resistencia esperada.",
+        "Evitar vaciar concreto bajo sol directo intenso o viento fuerte sin protección ni curado oportuno.",
+        "No pisar ni cargar prematuramente los elementos recién fundidos."
+      ]
+    },
+    {
+      "id": "CON-DESENCOFRADO",
+      "tema": "Tiempos orientativos de desencofrado y formaleta",
+      "recomendaciones": [
+        "Los tiempos de retiro de formaleta dependen del tipo de cemento, clima, luz/espesor del elemento y cargas actuantes; siempre confirme con el residente o ingeniero estructural.",
+        "Como referencia general de obra, costados de vigas, muros o columnas suelen retirarse antes que los fondos de losas o vigas cargadas, conservando apuntalamiento si el cálculo lo exige."
+      ]
+    },
+    {
+      "id": "MAM-BUENAS-PRACTICAS",
+      "tema": "Buenas prácticas en mampostería y acabados",
+      "recomendaciones": [
+        "Verificar plomo, nivel e hilo antes de levantar hiladas y descontar vanos de puertas y ventanas al calcular áreas.",
+        "Humedecer previamente superficies muy absorbentes cuando corresponda para mejorar adherencia sin encharcar.",
+        "Respetar el porcentaje de desperdicio en cortes, roturas y rebabas según el material."
+      ]
+    }
+  ]
+}
