@@ -1,0 +1,83 @@
+{
+  "moneda": "COP",
+  "ultima_actualizacion": "2026-11-29",
+  "nota": "Precios de referencia comercial en Colombia (noviembre 2026). Sujetos a cambios por ciudad, proveedor, volumen de compra y flete.",
+  "materiales": [
+    {
+      "id": "MAT-001",
+      "nombre": "Cemento gris uso general (bulto 50 kg)",
+      "categoria": "concreto_mortero",
+      "unidad": "bulto_50kg",
+      "precio_unitario": 31500,
+      "stock_referencia": 180
+    },
+    {
+      "id": "MAT-002",
+      "nombre": "Arena de peña / río lavada (referencia m3)",
+      "categoria": "concreto_mortero",
+      "unidad": "m3",
+      "precio_unitario": 85000,
+      "stock_referencia": 25
+    },
+    {
+      "id": "MAT-003",
+      "nombre": "Triturado / grava 1/2 a 3/4 pulgada (referencia m3)",
+      "categoria": "concreto_mortero",
+      "unidad": "m3",
+      "precio_unitario": 90000,
+      "stock_referencia": 22
+    },
+    {
+      "id": "MAT-004",
+      "nombre": "Bloque de arcilla #4",
+      "categoria": "mamposteria",
+      "unidad": "unidad",
+      "precio_unitario": 1800,
+      "stock_referencia": 2400,
+      "unidades_por_m2": 12.5
+    },
+    {
+      "id": "MAT-005",
+      "nombre": "Ladrillo tolete / común de arcilla",
+      "categoria": "mamposteria",
+      "unidad": "unidad",
+      "precio_unitario": 1000,
+      "stock_referencia": 3500,
+      "unidades_por_m2": 36.0
+    },
+    {
+      "id": "MAT-006",
+      "nombre": "Mortero de pega / pañete (bulto 40 kg)",
+      "categoria": "mamposteria",
+      "unidad": "bulto_40kg",
+      "precio_unitario": 29500,
+      "stock_referencia": 120
+    },
+    {
+      "id": "MAT-007",
+      "nombre": "Pegante para cerámica / porcelanato (bulto 25 kg)",
+      "categoria": "acabados",
+      "unidad": "bulto_25kg",
+      "precio_unitario": 26500,
+      "stock_referencia": 90,
+      "rendimiento_m2_por_bulto": 4.5
+    },
+    {
+      "id": "MAT-008",
+      "nombre": "Pintura vinilo interior/exterior (galón)",
+      "categoria": "acabados",
+      "unidad": "galon",
+      "precio_unitario": 65000,
+      "stock_referencia": 40,
+      "rendimiento_m2_por_galon_2_manos": 22.0
+    },
+    {
+      "id": "MAT-009",
+      "nombre": "Acero de refuerzo corrugado 1/2 pulgada (barra 6 m)",
+      "categoria": "acero",
+      "unidad": "barra_6m",
+      "precio_unitario": 24500,
+      "stock_referencia": 150
+    }
+  ]
+}
